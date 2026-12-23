@@ -1,5 +1,5 @@
 = Actuator MCP Server
-:revnumber: 4.0.10.1
+:revnumber: 4.0.11.1
 :toc: left
 
 Expose Spring Boot Actuator endpoints to AI assistants (Claude Code, Cursor and other MCP clients)
